@@ -1,0 +1,72 @@
+{
+  "dataset": "Wisconsin Diagnostic Breast Cancer (scikit-learn)",
+  "positive_class": "malignant (1)",
+  "negative_class": "benign (0)",
+  "train_rows": 426,
+  "test_rows": 143,
+  "random_state": 42,
+  "test_size": 0.25,
+  "calibration_methods": [
+    "sigmoid (Platt Scaling)",
+    "isotonic regression"
+  ],
+  "cross_validation_folds": 5,
+  "ece_bins": 10,
+  "metrics": [
+    {
+      "Model": "Logistic Regression",
+      "Probability Type": "Uncalibrated",
+      "Accuracy (threshold=0.5)": 0.965034965034965,
+      "ROC AUC": 0.9962264150943396,
+      "Brier Score": 0.02244056563937386,
+      "Log Loss": 0.07758960480292237,
+      "ECE (10 bins)": 0.024661138934598675
+    },
+    {
+      "Model": "Logistic Regression",
+      "Probability Type": "Platt Scaling",
+      "Accuracy (threshold=0.5)": 0.965034965034965,
+      "ROC AUC": 0.9968553459119497,
+      "Brier Score": 0.029496640583841428,
+      "Log Loss": 0.1131380189620603,
+      "ECE (10 bins)": 0.05872088500120863
+    },
+    {
+      "Model": "Logistic Regression",
+      "Probability Type": "Isotonic Regression",
+      "Accuracy (threshold=0.5)": 0.972027972027972,
+      "ROC AUC": 0.9949685534591195,
+      "Brier Score": 0.022486085197655357,
+      "Log Loss": 0.0811495968142369,
+      "ECE (10 bins)": 0.029884514698588036
+    },
+    {
+      "Model": "Random Forest",
+      "Probability Type": "Uncalibrated",
+      "Accuracy (threshold=0.5)": 0.965034965034965,
+      "ROC AUC": 0.9958071278825996,
+      "Brier Score": 0.03075808973095051,
+      "Log Loss": 0.10995696298579134,
+      "ECE (10 bins)": 0.050170042920042894
+    },
+    {
+      "Model": "Random Forest",
+      "Probability Type": "Platt Scaling",
+      "Accuracy (threshold=0.5)": 0.972027972027972,
+      "ROC AUC": 0.9955974842767297,
+      "Brier Score": 0.029169307162103506,
+      "Log Loss": 0.11558470648165085,
+      "ECE (10 bins)": 0.05560406533610189
+    },
+    {
+      "Model": "Random Forest",
+      "Probability Type": "Isotonic Regression",
+      "Accuracy (threshold=0.5)": 0.972027972027972,
+      "ROC AUC": 0.9937106918238994,
+      "Brier Score": 0.027227050877574363,
+      "Log Loss": 0.09694659034141662,
+      "ECE (10 bins)": 0.026010928685505433
+    }
+  ],
+  "note": "Educational demonstration only; not a clinical diagnostic system."
+}
